@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "description": "Delicious food awaits you!"
+  },
+  "nav": {
+    "menu": "Menu",
+    "news": "News",
+    "booking": "Booking",
+    "about": "About us",
+    "contacts": "Contacts"
+  },
+  "header": {
+    "login": "Login",
+    "logout": "Logout",
+    "phone": "+998(90)1758383833",
+    "email": "info@bmgsoft.com"
+  },
+  "home": {
+    "title": "Delicious food awaits you!",
+    "viewMenu": "View menu →"
+  },
+  "categories": {
+    "all": "All",
+    "first": "Soups",
+    "second": "Main dishes",
+    "salads": "Salads",
+    "drinks": "Drinks",
+    "fastfood": "Fast food",
+    "popular": "Popular dishes"
+  },
+  "carousel": {
+    "title": "Popular dishes",
+    "viewMenu": "View menu →"
+  },
+  "why": {
+    "title": "Why choose us?",
+    "desc": "Tickets for museums, sightseeing attractions and monuments",
+    "items": {
+      "quality": "Quality products",
+      "delivery": "Fast delivery",
+      "recipes": "Delicious recipes",
+      "atmosphere": "Cozy atmosphere",
+      "chefs": "Experienced chefs",
+      "service": "Great service"
+    }
+  },
+  "gallery": {
+    "title": "News/Gallery",
+    "viewAll": "View all →",
+    "authorName": "Sergey",
+    "text": "Use flexible structures to provide a reliable high-level overview. Iterative approaches to corporate data."
+  },
+  "table": {
+    "title": "Book a table",
+    "phone": "Your phone number",
+    "guests": "How many people?",
+    "date": "Select date",
+    "time": "Select time",
+    "place": "Select place",
+    "mapLink": "Choose place on map",
+    "submit": "Book now",
+    "guest1": "1 person",
+    "guest2": "2 people",
+    "guest3": "3 people",
+    "guest4": "4 people",
+    "guest5": "5 people",
+    "guest6": "6+ people",
+    "hall": "Main hall",
+    "terrace": "Terrace",
+    "vip": "VIP room",
+    "bar": "Bar area"
+  },
+  "booking": {
+    "title": "Booking",
+    "breadcrumb": "Booking",
+    "home": "Home",
+    "workingHours": "Working hours",
+    "wantToBook": "Want to book a table?",
+    "phone": "Your phone number",
+    "guests": "How many people?",
+    "date": "Select date",
+    "time": "Select time",
+    "place": "Select place",
+    "mapLink": "Choose place on map",
+    "submit": "Book now",
+    "contact": "Contact us",
+    "writeUs": "Write to us",
+    "callUs": "Call us",
+    "visitUs": "Visit us",
+    "address1": "Uzbekistan, Tashkent",
+    "address2": "Street, 24",
+    "guest1": "1 person",
+    "guest2": "2 people",
+    "guest3": "3 people",
+    "guest4": "4 people",
+    "guest5": "5 people",
+    "guest6": "6+ people",
+    "hall": "Main hall",
+    "terrace": "Terrace",
+    "vip": "VIP room",
+    "bar": "Bar area",
+    "days": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "sunday": "Sunday"
+    }
+  },
+  "menu": {
+    "title": "Menu",
+    "breadcrumb": "Menu",
+    "home": "Home",
+    "categories": {
+      "all": "All",
+      "first": "Soups",
+      "second": "Main dishes",
+      "salads": "Salads",
+      "drinks": "Drinks",
+      "fastfood": "Fast food",
+      "popular": "Popular dishes"
+    }
+  },
+  "news": {
+    "title": "News",
+    "breadcrumb": "News",
+    "home": "Home",
+    "gallery": "Gallery",
+    "text": "Use flexible structures to provide a reliable high-level overview. Iterative approaches to corporate data.",
+    "authorName": "Sergey"
+  },
+  "footer": {
+    "services": "Our services",
+    "company": "Our company",
+    "address": "Address",
+    "address1": "Uzbekistan, Tashkent",
+    "address2": "Street, 24",
+    "serviceItems": [
+      "Pricing",
+      "Tracking",
+      "Report a bug",
+      "Terms of service"
+    ],
+    "companyItems": [
+      "Reports",
+      "Contact us",
+      "Management"
+    ]
+  },
+  "about": {
+    "title": "About us",
+    "breadcrumb": "About us",
+    "home": "Home",
+    "intro1": "Since 1995, our mission at the restaurant has been to nourish and inspire every team member, guest and the community we serve. Through all these years, these core values remain at the heart of everything we do. From our menu to our services and ways of doing business — our fresh, unexpected and human perspective sets us apart. We call this Extraordinary Kindness. And it's in everything we do.",
+    "intro2": "With more than 450 restaurants across 26 states and more than 8,000 team members, we have been named by Forbes as one of America's Best Employers for Diversity for two consecutive years. The Denver Business Journal recognized us as one of the best places to work. We believe these successes are grounded in our unique and caring culture, where everyone who walks through our doors feels like a welcomed guest.",
+    "foodTitle": "Our food",
+    "foodText1": "Our passion is creating exceptional dining experiences at a great value. From traditional and contemporary dishes to our own culinary creations, such as premium-stuffed tortelloni, our freshly prepared recipes stand out with individuality, creativity and the vibrant flavors of cuisines from around the world.",
+    "foodText2": "From Penne Rosa to Japanese noodles, Honey salad and the world-famous Wisconsin Mac & Cheese — we use only the best and most wholesome ingredients. Every dish is made fresh and made to order. Our rich menu is full of bright, bold and pleasant flavors.",
+    "viewMenu": "View menu",
+    "pathTitle": "Our path",
+    "pathText1": "From the very beginning, we committed to offering fresh products, fresh ingredients and a fresh perspective on caring for our guests, team members and communities. We sincerely believe there is nothing that can bring people together or make the world better than a bowl of noodles.",
+    "pathText2": "As we continue to grow, we are implementing key initiatives throughout our company to support a bright future. Our impact report covers some of these areas, such as creating a menu filled with fresh and exciting new flavors; activating industry-leading benefits for people; and better ways to care for our communities — and our planet — which we call home.",
+    "teamTitle": "Our team"
+  },
+  "contacts": {
+    "title": "Contacts",
+    "breadcrumb": "Contacts",
+    "home": "Home",
+    "writeUs": "Write to us",
+    "callUs": "Call us",
+    "visitUs": "Visit us",
+    "address1": "Uzbekistan, Tashkent",
+    "address2": "Street, 24",
+    "writeForm": "Send us a message",
+    "formName": "Your name",
+    "formEmail": "Your E-mail",
+    "formPhone": "Your phone number",
+    "formMessage": "Your message",
+    "submit": "Send"
+  },
+ "cart": {
+  "title": "Cart",
+  "breadcrumb": "Cart",
+  "home": "Home",
+  "empty_title": "Your cart is empty",
+  "empty_desc": "You haven't added anything yet",
+  "go_menu": "Go to menu",
+  "summary": "Order summary",
+  "total": "Total",
+  "checkout": "Place order",
+  "continue_shopping": "Continue shopping",
+  "items": "Items",
+  "add_to_cart": "Add to cart",
+  "description": "Description",
+  "reviews": "reviews"
+}
+}
