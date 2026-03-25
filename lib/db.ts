@@ -129,8 +129,8 @@ export const productsApi = {
 };
 
 export const cartApi = {
-  getCurrent: () =>
-    apiFetch<ApiResponse<CartData>>("/cart/current", { auth: true }),
+  getCurrent: (userId: number) =>
+    apiFetch<ApiResponse<CartData>>(`/cart/current?userId=${userId}`, { auth: true }),
 
   addItem: (data: { userId: number; productId: number; quantity: number }) =>
     apiFetch<ApiResponse<CartData>>("/cart/items", { method: "POST", body: data, auth: true }),
